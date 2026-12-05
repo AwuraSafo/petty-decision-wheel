@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Petty Decision Wheel 🎡</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-card">
+    <span class="tag">🚨 ZERO ACCOUNTABILITY ENGINE 🚨</span>
+    <h1>The Petty Decision Wheel 🎡</h1>
+    <p class="intro">Stuck overthinking a tiny life choice? Spin the wheel and blame JavaScript for the consequences 💅✨</p>
+
+    <label for="dilemma-select" class="label">Pick your current crisis 👇:</label>
+    <select id="dilemma-select">
+      <option value="text">📱 Should I reply to that message now or leave them on delivered?</option>
+      <option value="food">🍲 Should I cook the food in my kitchen or order takeout?</option>
+      <option value="outing">💃 Should I actually go out tonight or cancel last minute?</option>
+      <option value="sleep">🛌 Should I go to sleep or watch "just one more" episode?</option>
+      <option value="money">💸 Should I buy that random thing in my cart?</option>
+      <option value="custom">🔮 Custom Crisis (Type your own dilemma below)</option>
+    </select>
+
+    <input
+      type="text"
+      id="custom-input"
+      class="hidden"
+      placeholder="Type your petty dilemma here... 👀"
+      maxlength="120"
+    />
+
+    <div class="wheel-stage">
+      <div class="pointer" aria-hidden="true">▼</div>
+      <div id="wheel" class="wheel">
+        <span>🎲 SPIN</span>
+      </div>
+    </div>
+
+    <button type="button" id="spin-btn">Consult the Chaos 🔮</button>
+
+    <section id="verdict-box" class="verdict-box hidden" aria-live="polite">
+      <p id="verdict-badge" class="verdict-badge"></p>
+      <h2 id="verdict-title"></h2>
+      <p id="verdict-reason" class="verdict-reason"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
